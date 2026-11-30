@@ -1,34 +1,38 @@
 # Hi, I'm Abdurrahman Fawmy
 
-Final-year **BSc (Hons) Cyber Security & Digital Forensics** student in Sri Lanka, focused on **security operations (SOC)** and **web application security**.
+Final-year **BSc (Hons) Cyber Security & Digital Forensics** student in Sri Lanka, focused on **security operations (SOC)**, **cloud security** and **web application security**.
 
-Open to SOC Analyst, Security Analyst and junior cybersecurity roles in Sri Lanka or remote.
+Open to SOC Analyst, Security Analyst and junior cybersecurity or cloud security roles in Sri Lanka or remote.
 
 ---
 
-### Featured project
+### Featured projects
 
-**[AEGIS — AI-Powered Web Vulnerability Scanner](https://github.com/abdurfwmy/AEGIS-AI-Web-Vulnerability-Scanner)**
+**[AEGIS: AI-Powered Web Vulnerability Scanner](https://github.com/abdurfwmy/AEGIS-AI-Web-Vulnerability-Scanner)**
 Combines Google Gemini, a custom scikit-learn model and a fail-closed safety controller to detect and verify **SQL injection, XSS and SSTI**.
 Best model: Gradient Boosting, 0.85 F1 · 70 automated tests · HTML / JSON / PDF reports.
 
+**[Network & Web Application Security Assessment Lab](https://github.com/abdurfwmy/network-web-security-assessment-lab)**
+Kali Linux against Metasploitable 2 and DVWA: Nmap enumeration, the vsftpd 2.3.4 backdoor (root shell), SQL injection and reflected XSS, with evidence, remediation and **how a SOC analyst would detect each attack**.
+
 ### Currently building
 
-- **SOC home lab** — Wazuh SIEM, Sysmon and attack simulation, with written incident reports
-- **Network traffic investigations** — packet-capture analysis with Wireshark
+- **SOC home lab**: Wazuh SIEM, Active Directory and Sysmon, attack simulation from Kali, MITRE ATT&CK mapping and written incident reports
+- **Cloud misconfiguration scanner**: Python checks of Terraform/AWS resources against CIS benchmarks, with AI-explained fixes
+- **Alert triage bot**: enriches Wazuh alerts with threat intelligence and drafts the incident ticket
 
 ### Skills
 
 | Area | Tools and topics |
 |---|---|
-| Security | Web app security (OWASP Top 10), vulnerability assessment, network traffic analysis |
-| Tools | Wireshark, Kali Linux, DVWA |
+| Security | SOC fundamentals, web app security (OWASP Top 10), vulnerability assessment, network traffic analysis |
+| Tools | Wireshark, Nmap, Metasploit, Kali Linux, DVWA, Autopsy |
 | Programming | Python (Requests, BeautifulSoup, scikit-learn, pandas, Streamlit, pytest) |
-| Systems | Linux, networking fundamentals |
+| Systems | Linux, networking fundamentals, VMware Workstation |
 
 ### Certifications
 
-- Fortinet NSE 1 — in progress
+- Fortinet Certified Fundamentals (FCF) in Cybersecurity: in progress
 
 ### Contact
 
