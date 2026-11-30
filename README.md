@@ -4,6 +4,8 @@ Final-year **BSc (Hons) Cyber Security & Digital Forensics** student in Sri Lank
 
 Open to SOC Analyst, Security Analyst and junior cybersecurity or cloud security roles in Sri Lanka or remote.
 
+**Portfolio website:** [abdurfwmy.github.io](https://abdurfwmy.github.io)
+
 ---
 
 ### Featured projects
@@ -36,4 +38,4 @@ Kali Linux against Metasploitable 2 and DVWA: Nmap enumeration, the vsftpd 2.3.4
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/abdurfwmy)
+[Website](https://abdurfwmy.github.io) · [LinkedIn](https://www.linkedin.com/in/abdurfwmy)
