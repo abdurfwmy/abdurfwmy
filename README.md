@@ -19,7 +19,7 @@ Kali Linux against Metasploitable 2 and DVWA: Nmap enumeration, the vsftpd 2.3.4
 
 ### Currently building
 
-- **SOC home lab**: Wazuh SIEM, Active Directory and Sysmon, attack simulation from Kali, MITRE ATT&CK mapping and written incident reports
+- **[Home SOC lab](https://github.com/abdurfwmy/home-soc-lab)**: Wazuh SIEM, Active Directory and Sysmon; password spraying, Kerberoasting and PowerShell attacks from Kali, caught by custom detection rules mapped to MITRE ATT&CK
 - **Cloud misconfiguration scanner**: Python checks of Terraform/AWS resources against CIS benchmarks, with AI-explained fixes
 - **Alert triage bot**: enriches Wazuh alerts with threat intelligence and drafts the incident ticket
 
