@@ -34,7 +34,9 @@ Kali Linux against Metasploitable 2 and DVWA: Nmap enumeration, the vsftpd 2.3.4
 
 ### Certifications
 
-- Fortinet NSE 1: Cybersecurity and Cloud Fundamentals (December 2026)
+- **Fortinet NSE 1 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/86ee2c3a-3476-4dd9-bfe5-050e79579306/public_url)
+- **AI Fluency: Framework & Foundations** · Anthropic · Nov 2026 · [Verify](https://verify.skilljar.com/c/3ra378es5bu9)
+- **Introduction to CIP** · OPSWAT Academy · Sep 2026
 - Fortinet NSE 2: Introduction to Next Generation Firewall (in progress)
 
 ### Contact
