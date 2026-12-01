@@ -34,7 +34,8 @@ Kali Linux against Metasploitable 2 and DVWA: Nmap enumeration, the vsftpd 2.3.4
 
 ### Certifications
 
-- Fortinet Certified Fundamentals (FCF) in Cybersecurity: in progress
+- Fortinet NSE 1: Cybersecurity and Cloud Fundamentals (December 2026)
+- Fortinet NSE 2: Introduction to Next Generation Firewall (in progress)
 
 ### Contact
 
