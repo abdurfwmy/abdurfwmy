@@ -1,1 +1,44 @@
-IyBIaSwgSSdtIEFiZHVycmFobWFuIEZhd215CgpGaW5hbC15ZWFyICoqQlNjIChIb25zKSBDeWJlciBTZWN1cml0eSAmIERpZ2l0YWwgRm9yZW5zaWNzKiogc3R1ZGVudCBpbiBTcmkgTGFua2EsIGZvY3VzZWQgb24gKipzZWN1cml0eSBvcGVyYXRpb25zIChTT0MpKiosICoqY2xvdWQgc2VjdXJpdHkqKiBhbmQgKip3ZWIgYXBwbGljYXRpb24gc2VjdXJpdHkqKi4KCk9wZW4gdG8gU09DIEFuYWx5c3QsIFNlY3VyaXR5IEFuYWx5c3QgYW5kIGp1bmlvciBjeWJlcnNlY3VyaXR5IG9yIGNsb3VkIHNlY3VyaXR5IHJvbGVzIGluIFNyaSBMYW5rYSBvciByZW1vdGUuCgoqKlBvcnRmb2xpbyB3ZWJzaXRlOioqIFthYmR1cmZ3bXkuZ2l0aHViLmlvXShodHRwczovL2FiZHVyZndteS5naXRodWIuaW8pCgotLS0KCiMjIyBGZWF0dXJlZCBwcm9qZWN0cwoKKipbQUVHSVM6IEFJLVBvd2VyZWQgV2ViIFZ1bG5lcmFiaWxpdHkgU2Nhbm5lcl0oaHR0cHM6Ly9naXRodWIuY29tL2FiZHVyZndteS9BRUdJUy1BSS1XZWItVnVsbmVyYWJpbGl0eS1TY2FubmVyKSoqCkNvbWJpbmVzIEdvb2dsZSBHZW1pbmksIGEgY3VzdG9tIHNjaWtpdC1sZWFybiBtb2RlbCBhbmQgYSBmYWlsLWNsb3NlZCBzYWZldHkgY29udHJvbGxlciB0byBkZXRlY3QgYW5kIHZlcmlmeSAqKlNRTCBpbmplY3Rpb24sIFhTUyBhbmQgU1NUSSoqLgpCZXN0IG1vZGVsOiBHcmFkaWVudCBCb29zdGluZywgMC44NSBGMSDCtyA3MCBhdXRvbWF0ZWQgdGVzdHMgwrcgSFRNTCAvIEpTT04gLyBQREYgcmVwb3J0cy4KCioqW05ldHdvcmsgJiBXZWIgQXBwbGljYXRpb24gU2VjdXJpdHkgQXNzZXNzbWVudCBMYWJdKGh0dHBzOi8vZ2l0aHViLmNvbS9hYmR1cmZ3bXkvbmV0d29yay13ZWItc2VjdXJpdHktYXNzZXNzbWVudC1sYWIpKioKS2FsaSBMaW51eCBhZ2FpbnN0IE1ldGFzcGxvaXRhYmxlIDIgYW5kIERWV0E6IE5tYXAgZW51bWVyYXRpb24sIHRoZSB2c2Z0cGQgMi4zLjQgYmFja2Rvb3IgKHJvb3Qgc2hlbGwpLCBTUUwgaW5qZWN0aW9uIGFuZCByZWZsZWN0ZWQgWFNTLCB3aXRoIGV2aWRlbmNlLCByZW1lZGlhdGlvbiBhbmQgKipob3cgYSBTT0MgYW5hbHlzdCB3b3VsZCBkZXRlY3QgZWFjaCBhdHRhY2sqKi4KCiMjIyBDdXJyZW50bHkgYnVpbGRpbmcKCi0gKipbSG9tZSBTT0MgbGFiXShodHRwczovL2dpdGh1Yi5jb20vYWJkdXJmd215L2hvbWUtc29jLWxhYikqKjogV2F6dWggU0lFTSwgQWN0aXZlIERpcmVjdG9yeSBhbmQgU3lzbW9uOyBwYXNzd29yZCBzcHJheWluZywgS2VyYmVyb2FzdGluZyBhbmQgUG93ZXJTaGVsbCBhdHRhY2tzIGZyb20gS2FsaSwgY2F1Z2h0IGJ5IGN1c3RvbSBkZXRlY3Rpb24gcnVsZXMgbWFwcGVkIHRvIE1JVFJFIEFUVCZDSwotICoqQ2xvdWQgbWlzY29uZmlndXJhdGlvbiBzY2FubmVyKio6IFB5dGhvbiBjaGVja3Mgb2YgVGVycmFmb3JtL0FXUyByZXNvdXJjZXMgYWdhaW5zdCBDSVMgYmVuY2htYXJrcywgd2l0aCBBSS1leHBsYWluZWQgZml4ZXMKLSAqKkFsZXJ0IHRyaWFnZSBib3QqKjogZW5yaWNoZXMgV2F6dWggYWxlcnRzIHdpdGggdGhyZWF0IGludGVsbGlnZW5jZSBhbmQgZHJhZnRzIHRoZSBpbmNpZGVudCB0aWNrZXQKCiMjIyBTa2lsbHMKCnwgQXJlYSB8IFRvb2xzIGFuZCB0b3BpY3MgfAp8LS0tfC0tLXwKfCBTZWN1cml0eSB8IFNPQyBmdW5kYW1lbnRhbHMsIHdlYiBhcHAgc2VjdXJpdHkgKE9XQVNQIFRvcCAxMCksIHZ1bG5lcmFiaWxpdHkgYXNzZXNzbWVudCwgbmV0d29yayB0cmFmZmljIGFuYWx5c2lzIHwKfCBUb29scyB8IFdpcmVzaGFyaywgTm1hcCwgTWV0YXNwbG9pdCwgS2FsaSBMaW51eCwgRFZXQSwgQXV0b3BzeSB8CnwgUHJvZ3JhbW1pbmcgfCBQeXRob24gKFJlcXVlc3RzLCBCZWF1dGlmdWxTb3VwLCBzY2lraXQtbGVhcm4sIHBhbmRhcywgU3RyZWFtbGl0LCBweXRlc3QpIHwKfCBTeXN0ZW1zIHwgTGludXgsIG5ldHdvcmtpbmcgZnVuZGFtZW50YWxzLCBWTXdhcmUgV29ya3N0YXRpb24gfAoKIyMjIENlcnRpZmljYXRpb25zCgotICoqRm9ydGluZXQgTlNFIDEgQ2VydGlmaWVkIGluIEN5YmVyc2VjdXJpdHkqKiDCtyBGb3J0aW5ldCDCtyBEZWMgMjAyNiDCtyBbVmVyaWZ5IG9uIENyZWRseV0oaHR0cHM6Ly93d3cuY3JlZGx5LmNvbS9iYWRnZXMvODZlZTJjM2EtMzQ3Ni00ZGQ5LWJmZTUtMDUwZTc5NTc5MzA2L3B1YmxpY191cmwpCi0gKipBSSBGbHVlbmN5OiBGcmFtZXdvcmsgJiBGb3VuZGF0aW9ucyoqIMK3IEFudGhyb3BpYyDCtyBOb3YgMjAyNiDCtyBbVmVyaWZ5XShodHRwczovL3ZlcmlmeS5za2lsbGphci5jb20vYy8zcmEzNzhlczVidTkpCi0gKipJbnRyb2R1Y3Rpb24gdG8gQ0lQKiogwrcgT1BTV0FUIEFjYWRlbXkgwrcgU2VwIDIwMjYKLSAqKkZvcnRpbmV0IE5TRSAyIENlcnRpZmllZCBpbiBDeWJlcnNlY3VyaXR5KiogwrcgРm9ydGluZXQgwrcgRGVjIDIwMjYgwrcgW1ZlcmlmeSBvbiBDcmVkbHldKGh0dHBzOi8vd3d3LmNyZWRseS5jb20vYmFkZ2VzLzcxNjg2ZDQ1LTRiNTMtNDcxYS1hMjQyLWIzYTQ4M2I3ZTA2MS9wdWJsaWNfdXJsKQoKIyMjIENvbnRhY3QKCltXZWJzaXRlXShodHRwczovL2FiZHVyZndteS5naXRodWIuaW8pIMK3IFtMaW5rZWRJbl0oaHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2FiZHVyZndteSkK
+# Hi, I'm Abdurrahman Fawmy
+
+Final-year **BSc (Hons) Cyber Security & Digital Forensics** student in Sri Lanka, focused on **security operations (SOC)**, **cloud security** and **web application security**.
+
+Open to SOC Analyst, Security Analyst and junior cybersecurity or cloud security roles in Sri Lanka or remote.
+
+**Portfolio website:** [abdurfwmy.github.io](https://abdurfwmy.github.io)
+
+---
+
+### Featured projects
+
+**[AEGIS: AI-Powered Web Vulnerability Scanner](https://github.com/abdurfwmy/AEGIS-AI-Web-Vulnerability-Scanner)**
+Combines Google Gemini, a custom scikit-learn model and a fail-closed safety controller to detect and verify **SQL injection, XSS and SSTI**.
+Best model: Gradient Boosting, 0.85 F1 · 70 automated tests · HTML / JSON / PDF reports.
+
+**[Network & Web Application Security Assessment Lab](https://github.com/abdurfwmy/network-web-security-assessment-lab)**
+Kali Linux against Metasploitable 2 and DVWA: Nmap enumeration, the vsftpd 2.3.4 backdoor (root shell), SQL injection and reflected XSS, with evidence, remediation and **how a SOC analyst would detect each attack**.
+
+### Currently building
+
+- **[Home SOC lab](https://github.com/abdurfwmy/home-soc-lab)**: Wazuh SIEM, Active Directory and Sysmon; password spraying, Kerberoasting and PowerShell attacks from Kali, caught by custom detection rules mapped to MITRE ATT&CK
+- **Cloud misconfiguration scanner**: Python checks of Terraform/AWS resources against CIS benchmarks, with AI-explained fixes
+- **Alert triage bot**: enriches Wazuh alerts with threat intelligence and drafts the incident ticket
+
+### Skills
+
+| Area | Tools and topics |
+|---|---|
+| Security | SOC fundamentals, web app security (OWASP Top 10), vulnerability assessment, network traffic analysis |
+| Tools | Wireshark, Nmap, Metasploit, Kali Linux, DVWA, Autopsy |
+| Programming | Python (Requests, BeautifulSoup, scikit-learn, pandas, Streamlit, pytest) |
+| Systems | Linux, networking fundamentals, VMware Workstation |
+
+### Certifications
+
+- **Fortinet NSE 1 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/86ee2c3a-3476-4dd9-bfe5-050e79579306/public_url)
+- **AI Fluency: Framework & Foundations** · Anthropic · Nov 2026 · [Verify](https://verify.skilljar.com/c/3ra378es5bu9)
+- **Introduction to CIP** · OPSWAT Academy · Sep 2026
+- **Fortinet NSE 2 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/71686d45-4b53-471a-a242-b3a483b7e061/public_url)
+
+### Contact
+
+[Website](https://abdurfwmy.github.io) · [LinkedIn](https://www.linkedin.com/in/abdurfwmy)
