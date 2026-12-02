@@ -14,12 +14,14 @@ Open to SOC Analyst, Security Analyst and junior cybersecurity or cloud security
 Combines Google Gemini, a custom scikit-learn model and a fail-closed safety controller to detect and verify **SQL injection, XSS and SSTI**.
 Best model: Gradient Boosting, 0.85 F1 · 70 automated tests · HTML / JSON / PDF reports.
 
+**[Home SOC lab](https://github.com/abdurfwmy/home-soc-lab)**
+A Wazuh SIEM watching a Windows Active Directory domain with Sysmon. Attacks from Kali — **password spraying, brute force and Kerberoasting** — detected end-to-end and confirmed in the Wazuh alert log, with **6 custom rules mapped to MITRE ATT&CK** and incident reports (timeline, evidence, impact, fix).
+
 **[Network & Web Application Security Assessment Lab](https://github.com/abdurfwmy/network-web-security-assessment-lab)**
 Kali Linux against Metasploitable 2 and DVWA: Nmap enumeration, the vsftpd 2.3.4 backdoor (root shell), SQL injection and reflected XSS, with evidence, remediation and **how a SOC analyst would detect each attack**.
 
 ### Currently building
 
-- **[Home SOC lab](https://github.com/abdurfwmy/home-soc-lab)**: Wazuh SIEM, Active Directory and Sysmon; password spraying, Kerberoasting and PowerShell attacks from Kali, caught by custom detection rules mapped to MITRE ATT&CK
 - **Cloud misconfiguration scanner**: Python checks of Terraform/AWS resources against CIS benchmarks, with AI-explained fixes
 - **Alert triage bot**: enriches Wazuh alerts with threat intelligence and drafts the incident ticket
 
