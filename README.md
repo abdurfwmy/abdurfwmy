@@ -38,8 +38,8 @@ Combines Google Gemini, a custom scikit-learn model and a **fail-closed safety c
 
 - **Fortinet NSE 1 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/86ee2c3a-3476-4dd9-bfe5-050e79579306/public_url)
 - **Fortinet NSE 2 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/71686d45-4b53-471a-a242-b3a483b7e061/public_url)
-- **Fortinet NSE 3 Certified in Cybersecurity** · Fortinet · Dec 2026
-- **Fortinet FortiGate 7.6 Operator** · Fortinet · Dec 2026
+- **Fortinet NSE 3 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/a6d762cc-3e6e-47c7-a5a2-42541c635aa9/public_url)
+- **Fortinet FortiGate 7.6 Operator** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/04886a85-41b5-4056-a9a8-07878a31ad8d/public_url)
 - **AI Fluency: Framework & Foundations** · Anthropic · Nov 2026 · [Verify](https://verify.skilljar.com/c/3ra378es5bu9)
 - **Introduction to CIP** · OPSWAT Academy · Sep 2026
 - **Microsoft Learn: Security, Compliance & Identity** · 2026
