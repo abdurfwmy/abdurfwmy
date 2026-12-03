@@ -1,43 +1,46 @@
 # Hi, I'm Abdurrahman Fawmy
 
-Final-year **BSc (Hons) Cyber Security & Digital Forensics** student in Sri Lanka, focused on **security operations (SOC)**, **cloud security** and **web application security**.
+Final-year **BSc (Hons) Cyber Security & Digital Forensics** student in Sri Lanka, focused on **security operations (SOC)**, **detection & response** and **email / web application security**.
 
 Open to SOC Analyst, Security Analyst and junior cybersecurity or cloud security roles in Sri Lanka or remote.
 
-**Portfolio website:** [abdurfwmy.github.io](https://abdurfwmy.github.io)
+**Portfolio:** [abdurfwmy.github.io](https://abdurfwmy.github.io)
+
+> "I learn security by building it: I attack a system, detect the attack, and write the fix."
 
 ---
 
 ### Featured projects
 
-**[AEGIS: AI-Powered Web Vulnerability Scanner](https://github.com/abdurfwmy/AEGIS-AI-Web-Vulnerability-Scanner)**
-Combines Google Gemini, a custom scikit-learn model and a fail-closed safety controller to detect and verify **SQL injection, XSS and SSTI**.
-Best model: Gradient Boosting, 0.85 F1 · 70 automated tests · HTML / JSON / PDF reports.
+**[Home SOC Lab](https://github.com/abdurfwmy/home-soc-lab)** — Wazuh SIEM + Windows Active Directory + Sysmon
+Ran real attacks from Kali (password spraying, brute force, Kerberoasting, post-exploitation) and detected them with **6 custom rules mapped to MITRE ATT&CK** — 5/6 validated end-to-end, with incident reports.
 
-**[Network & Web Application Security Assessment Lab](https://github.com/abdurfwmy/network-web-security-assessment-lab)**
-Kali Linux against Metasploitable 2 and DVWA: Nmap enumeration, the vsftpd 2.3.4 backdoor (root shell), SQL injection and reflected XSS, with evidence, remediation and **how a SOC analyst would detect each attack**.
+**[SOC Alert Triage Bot](https://github.com/abdurfwmy/soc-alert-triage-bot)** — automated Tier-1 triage
+Ingests Wazuh alerts, enriches them (GeoIP, threat intel, asset/account context, MITRE ATT&CK), scores the risk, correlates bursts, and auto-decides **escalate / investigate / monitor / close** — with a written reason each time. 11 tests, no dependencies.
 
-### Currently building
+**[Phishing Email Triage Analyzer](https://github.com/abdurfwmy/phish-triage-analyzer)** — reported-email first pass
+Parses `.eml`, runs **SPF/DKIM/DMARC** + header checks, detects lookalike / impersonation senders, analyses URLs and attachments, and returns a verdict with an **IOC export**. Offline by design. 8 tests.
 
-- **[Home SOC lab](https://github.com/abdurfwmy/home-soc-lab)**: Wazuh SIEM, Active Directory and Sysmon; password spraying, Kerberoasting and PowerShell attacks from Kali, caught by custom detection rules mapped to MITRE ATT&CK
-- **Cloud misconfiguration scanner**: Python checks of Terraform/AWS resources against CIS benchmarks, with AI-explained fixes
-- **Alert triage bot**: enriches Wazuh alerts with threat intelligence and drafts the incident ticket
+**[AEGIS: AI-Powered Web Vulnerability Scanner](https://github.com/abdurfwmy/AEGIS-AI-Web-Vulnerability-Scanner)** — final-year project
+Combines Google Gemini, a custom scikit-learn model and a **fail-closed safety controller** to detect and verify **SQL injection, XSS and SSTI**. Gradient Boosting 0.85 F1 · 70 automated tests · HTML / JSON / PDF reports.
 
 ### Skills
 
 | Area | Tools and topics |
 |---|---|
-| Security | SOC fundamentals, web app security (OWASP Top 10), vulnerability assessment, network traffic analysis |
-| Tools | Wireshark, Nmap, Metasploit, Kali Linux, DVWA, Autopsy |
-| Programming | Python (Requests, BeautifulSoup, scikit-learn, pandas, Streamlit, pytest) |
-| Systems | Linux, networking fundamentals, VMware Workstation |
+| Security operations | SIEM (Wazuh), Sysmon, log analysis, alert triage, detection engineering, incident response, MITRE ATT&CK |
+| Email & web security | Phishing analysis (SPF/DKIM/DMARC, IOCs), OWASP Top 10, SQL injection, XSS, DVWA |
+| Programming & automation | Python (Requests, BeautifulSoup, scikit-learn, pandas, pytest), Bash, PowerShell, SQL, Git |
+| Networking & systems | TCP/IP, DNS, Wireshark, Nmap, Kali Linux, Windows AD, VMware; Azure & AWS fundamentals |
+| Forensics | Autopsy disk image analysis, evidence handling |
 
 ### Certifications
 
 - **Fortinet NSE 1 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/86ee2c3a-3476-4dd9-bfe5-050e79579306/public_url)
+- **Fortinet NSE 2 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/71686d45-4b53-471a-a242-b3a483b7e061/public_url)
 - **AI Fluency: Framework & Foundations** · Anthropic · Nov 2026 · [Verify](https://verify.skilljar.com/c/3ra378es5bu9)
 - **Introduction to CIP** · OPSWAT Academy · Sep 2026
-- **Fortinet NSE 2 Certified in Cybersecurity** · Fortinet · Dec 2026 · [Verify on Credly](https://www.credly.com/badges/71686d45-4b53-471a-a242-b3a483b7e061/public_url)
+- **Microsoft Learn: Security, Compliance & Identity** · 2026
 
 ### Contact
 
