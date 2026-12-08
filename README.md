@@ -15,8 +15,8 @@ Open to SOC Analyst, Security Analyst and junior cybersecurity or cloud security
 **[Home SOC Lab](https://github.com/abdurfwmy/home-soc-lab)** — Wazuh SIEM + Windows Active Directory + Sysmon
 Ran real attacks from Kali (password spraying, brute force, Kerberoasting, post-exploitation) and detected them with **6 custom rules mapped to MITRE ATT&CK** — 5/6 validated end-to-end, with incident reports.
 
-**[SOC Alert Triage Bot](https://github.com/abdurfwmy/soc-alert-triage-bot)** — automated Tier-1 triage
-Ingests Wazuh alerts, enriches them (GeoIP, threat intel, asset/account context, MITRE ATT&CK), scores the risk, correlates bursts, and auto-decides **escalate / investigate / monitor / close** — with a written reason each time. 11 tests, no dependencies.
+**[SOC Alert Triage Bot](https://github.com/abdurfwmy/soc-alert-triage-bot)** — AI-assisted Tier-1 triage
+Ingests Wazuh alerts, enriches them (GeoIP, threat intel, asset/account context, MITRE ATT&CK), scores the risk, correlates bursts, and auto-decides **escalate / investigate / monitor / close** — with a written reason each time. Adds guardrailed analyst briefs (the model explains, never decides), a human-approval gate for closures, and an evaluation against 36 analyst-labelled alerts. 29 tests, no dependencies.
 
 **[Phishing Email Triage Analyzer](https://github.com/abdurfwmy/phish-triage-analyzer)** — reported-email first pass
 Parses `.eml`, runs **SPF/DKIM/DMARC** + header checks, detects lookalike / impersonation senders, analyses URLs and attachments, and returns a verdict with an **IOC export**. Offline by design. 8 tests.
