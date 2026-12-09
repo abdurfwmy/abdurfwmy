@@ -18,6 +18,9 @@ Ran real attacks from Kali (password spraying, brute force, Kerberoasting, post-
 **[SOC Alert Triage Bot](https://github.com/abdurfwmy/soc-alert-triage-bot)** — AI-assisted Tier-1 triage
 Ingests Wazuh alerts, enriches them (GeoIP, threat intel, asset/account context, MITRE ATT&CK), scores the risk, correlates bursts, and auto-decides **escalate / investigate / monitor / close** — with a written reason each time. Adds guardrailed analyst briefs (the model explains, never decides), a human-approval gate for closures, and an evaluation against 36 analyst-labelled alerts. 29 tests, no dependencies.
 
+**[DetectForge](https://github.com/abdurfwmy/detection-as-code-pipeline)** — detection-as-code
+Sigma-style YAML rules mapped to MITRE ATT&CK, where every rule carries its own tests. A Python engine and CLI validate rules, run the tests, replay sample logs and report coverage, with GitHub Actions re-checking on every commit. 10 rules, 25 tests, 0 false alerts on the benign sample.
+
 **[Phishing Email Triage Analyzer](https://github.com/abdurfwmy/phish-triage-analyzer)** — reported-email first pass
 Parses `.eml`, runs **SPF/DKIM/DMARC** + header checks, detects lookalike / impersonation senders, analyses URLs and attachments, and returns a verdict with an **IOC export**. Offline by design. 8 tests.
 
